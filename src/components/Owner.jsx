@@ -1,6 +1,7 @@
 import React from 'react';
 import { visitingCard } from '../assets';
 import styles from '../style';
+import ownerImage from '../assets/owner.jpeg';
 
 const Owner = () => {
   return (
@@ -61,7 +62,7 @@ const Owner = () => {
             <div className="relative">
               <div className="w-80 h-96 bg-accent rounded-lg shadow-lg p-4">
                 <img 
-                  src={visitingCard} 
+                  src={ownerImage} 
                   alt="Gulab Kotwal - Owner Mayur Sales Corporation" 
                   className="w-full h-full object-cover rounded-lg"
                 />
