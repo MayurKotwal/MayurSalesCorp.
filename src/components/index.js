@@ -1,25 +1,21 @@
-import Billing from './Billing'
-import Business from './Business'
-import CardDeal from './CardDeal'
-import Clients from './Clients'
-import CTA from './CTA'
-import Feedback from './Feedback'
+import About from './About'
+import Contact from './Contact'
 import Footer from './Footer'
 import Hero from './Hero'
 import Navbar from './Navbar'
+import Owner from './Owner'
+import Products from './Products'
 import Stats from './Stats'
-import Testimonials from './Testimonials'
+import WhyChooseUs from './WhyChooseUs'
 
 export {
-    Billing,
-    Business,
-    CardDeal,
-    Clients,
-    CTA,
-    Feedback,
+    About,
+    Contact,
     Footer,
     Hero,
     Navbar,
+    Owner,
+    Products,
     Stats,
-    Testimonials
+    WhyChooseUs
 }

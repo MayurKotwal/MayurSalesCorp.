@@ -1,15 +1,8 @@
 import { 
-  people01, 
-  people02, 
-  people03, 
   facebook, 
   instagram, 
   linkedin, 
   twitter, 
-  airbnb, 
-  binance, 
-  coinbase, 
-  dropbox, 
   send, 
   shield, 
   star
@@ -21,16 +14,20 @@ export const navLinks = [
     title: "Home",
   },
   {
-    id: "features",
-    title: "Features",
+    id: "about",
+    title: "About",
   },
   {
-    id: "product",
-    title: "Product",
+    id: "owner",
+    title: "Owner",
   },
   {
-    id: "clients",
-    title: "Clients",
+    id: "products",
+    title: "Products",
+  },
+  {
+    id: "contact",
+    title: "Contact",
   },
 ];
 
@@ -38,23 +35,23 @@ export const features = [
   {
     id: "feature-1",
     icon: star,
-    title: "Rewards",
+    title: "Quality Materials",
     content:
-      "The best credit cards offer some tantalizing combinations of promotions and prizes",
+      "We provide only the highest quality FRP raw materials sourced from trusted manufacturers.",
   },
   {
     id: "feature-2",
     icon: shield,
-    title: "100% Secured",
+    title: "Reliable Supply",
     content:
-      "We take proactive steps make sure your information and transactions are secure.",
+      "Consistent availability and reliable supply chain to keep your projects on track.",
   },
   {
     id: "feature-3",
     icon: send,
-    title: "Balance Transfer",
+    title: "Fast Delivery",
     content:
-      "A balance transfer credit card can save you a lot of money in interest charges.",
+      "Quick turnaround times with efficient logistics for urgent project requirements.",
   },
 ];
 
@@ -62,108 +59,112 @@ export const feedback = [
   {
     id: "feedback-1",
     content:
-      "Money is only a tool. It will take you wherever you wish, but it will not replace you as the driver.",
-    name: "Herman Jensen",
-    title: "Founder & Leader",
-    img: people01,
+      "Mayur Sales Corporation has been our trusted supplier for FRP materials for over 3 years. Their quality and service are exceptional.",
+    name: "Rajesh Kumar",
+    title: "Production Manager",
+    img: null,
   },
   {
     id: "feedback-2",
     content:
-      "Money makes your life easier. If you're lucky to have it, you're lucky.",
-    name: "Steve Mark",
-    title: "Founder & Leader",
-    img: people02,
+      "Fast delivery and competitive pricing. They understand our business needs and always deliver on time.",
+    name: "Priya Sharma",
+    title: "Procurement Head",
+    img: null,
   },
   {
     id: "feedback-3",
     content:
-      "It is usually people in the money business, finance, and international trade that are really rich.",
-    name: "Kenn Gallagher",
-    title: "Founder & Leader",
-    img: people03,
+      "Excellent technical support and quality materials. Highly recommended for all FRP requirements.",
+    name: "Amit Patel",
+    title: "Factory Owner",
+    img: null,
   },
 ];
 
 export const stats = [
   {
     id: "stats-1",
-    title: "User Active",
-    value: "3800+",
+    title: "Years Experience",
+    value: "10+",
   },
   {
     id: "stats-2",
-    title: "Trusted by Company",
-    value: "230+",
+    title: "Happy Customers",
+    value: "500+",
   },
   {
     id: "stats-3",
-    title: "Transaction",
-    value: "$230M+",
+    title: "Products Delivered",
+    value: "1000+",
   },
 ];
 
 export const footerLinks = [
   {
-    title: "Useful Links",
+    title: "Company",
     links: [
       {
-        name: "Content",
-        link: "https://www.hoobank.com/content/",
+        name: "About Us",
+        link: "#about",
       },
       {
-        name: "How it Works",
-        link: "https://www.hoobank.com/how-it-works/",
+        name: "Our Products",
+        link: "#products",
       },
       {
-        name: "Create",
-        link: "https://www.hoobank.com/create/",
+        name: "Why Choose Us",
+        link: "#why-choose-us",
       },
       {
-        name: "Explore",
-        link: "https://www.hoobank.com/explore/",
-      },
-      {
-        name: "Terms & Services",
-        link: "https://www.hoobank.com/terms-and-services/",
+        name: "Contact Us",
+        link: "#contact",
       },
     ],
   },
   {
-    title: "Community",
+    title: "Products",
     links: [
       {
-        name: "Help Center",
-        link: "https://www.hoobank.com/help-center/",
+        name: "Resin",
+        link: "#products",
       },
       {
-        name: "Partners",
-        link: "https://www.hoobank.com/partners/",
+        name: "Hardener",
+        link: "#products",
       },
       {
-        name: "Suggestions",
-        link: "https://www.hoobank.com/suggestions/",
+        name: "Pigments",
+        link: "#products",
       },
       {
-        name: "Blog",
-        link: "https://www.hoobank.com/blog/",
+        name: "Tools & Brushes",
+        link: "#products",
       },
       {
-        name: "Newsletters",
-        link: "https://www.hoobank.com/newsletters/",
+        name: "Mat & Fabric",
+        link: "#products",
       },
     ],
   },
   {
-    title: "Partner",
+    title: "Contact",
     links: [
       {
-        name: "Our Partner",
-        link: "https://www.hoobank.com/our-partner/",
+        name: "Phone: +91 77190 74791",
+        link: "tel:+917719074791",
       },
       {
-        name: "Become a Partner",
-        link: "https://www.hoobank.com/become-a-partner/",
+        name: "Email: kotwal_gulab@rediffmail.com",
+        link: "mailto:kotwal_gulab@rediffmail.com",
+      },
+      {
+        name: "Address: Plot No. 364, Shop No. 3",
+        link: "#contact",
+      },
+      {
+        name: "Nanekarwadi, Chakan - 410 501",
+        link: "#contact",
       },
     ],
   },
@@ -195,18 +196,18 @@ export const socialMedia = [
 export const clients = [
   {
     id: "client-1",
-    logo: airbnb,
+    logo: null,
   },
   {
     id: "client-2",
-    logo: binance,
+    logo: null,
   },
   {
     id: "client-3",
-    logo: coinbase,
+    logo: null,
   },
   {
     id: "client-4",
-    logo: dropbox,
+    logo: null,
   },
 ];

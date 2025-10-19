@@ -5,10 +5,14 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: "#00040f",
-        secondary: "#00f6ff",
-        dimWhite: "rgba(255, 255, 255, 0.7)",
-        dimBlue: "rgba(9, 151, 124, 0.1)",
+        primary: "#1e3a8a", // Professional blue
+        secondary: "#3b82f6", // Lighter blue
+        accent: "#f8fafc", // Light gray/white
+        dimWhite: "rgba(255, 255, 255, 0.9)",
+        dimBlue: "rgba(59, 130, 246, 0.1)",
+        textPrimary: "#1e293b", // Dark gray for text
+        textSecondary: "#64748b", // Medium gray for secondary text
+        background: "#ffffff", // Pure white background
       },
       fontFamily: {
         poppins: ["Poppins", "sans-serif"],
