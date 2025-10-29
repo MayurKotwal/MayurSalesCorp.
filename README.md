@@ -1,30 +1,71 @@
-# HooBank - Business Website Template
+Mayur Sales Corporation – Business Website
 
-Modern responsive business website design made with React and Tailwind CSS.
+A modern, responsive business website for Mayur Sales Corporation, built with React.js, Vite, and Tailwind CSS.
+The site presents company information, products, testimonials, and a strong call to action, optimized for performance and modern browsers.
 
-⚠️ **All names, information and assets used are fake and do not represent a real componany.** ⚠️
+🌐 Live Website: https://mayursalescorporation.vercel.app/
 
-Live demo can be found under this [**link**](https://business-website-template.onrender.com/).
+📄 Overview
 
-![image](https://user-images.githubusercontent.com/72783924/222011304-859783c2-3a38-47b6-9427-d323f01d0fba.png)
+This website serves as the official online presence of Mayur Sales Corporation.
+It showcases our products, client testimonials, and business information in a clean, professional, and mobile-friendly layout.
+
+🧩 Layout Structure
+
+Header – Navigation bar with logo and links
+
+Hero Section – Introduction and company tagline
+
+Features Section – Key offerings and services
+
+Billing Section – Detailed business information and advantages
+
+Product Showcase – Highlighted products or categories
+
+Testimonials Section – Client feedback and experiences
+
+Clients Section – Trusted business partners and clients
+
+Call to Action (CTA) – Encourage user engagement
+
+Footer – Contact details and social media links
+
+🛠️ Built With
+
+React.js – Component-based UI library
+
+Vite – Lightning-fast build tool
+
+Tailwind CSS – Utility-first CSS framework
+
+🚀 Getting Started
+
+Follow the steps below to run the project locally:
+
+# Clone the repository
+git clone https://github.com/your-username/mayur-sales-corporation.git
+
+# Navigate to the project folder
+cd mayur-sales-corporation
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
 
 
-## Layout
-- Header
-- Hero section
-- Features section
-- Billing section
-- Product showcase section
-- Testimonials section
-- Clients section
-- Call to action section
-- Footer
+Then open http://localhost:5173/
+ in your browser.
 
-## Built With
-- React.js
-- Tailwind CSS
-- Vite
+📦 Deployment
 
-## Acknowledgments
-- [**Original Figma Design**](https://www.figma.com/file/bUGIPys15E78w9bs1l4tgS/HooBank?node-id=310%3A485&t=Jkk7MU9hZJ5HoVph-0)
-- [**JavaScript Mastery video**](https://youtu.be/_oO4Qi5aVZs)
+The site is deployed and hosted on Vercel.
+Any updates pushed to the main branch will automatically trigger a new deployment.
+
+🔗 Live URL: https://mayursalescorporation.vercel.app/
+
+📞 Contact
+
+Mayur Sales Corporation
+Website: https://mayursalescorporation.vercel.app/
